@@ -4,6 +4,14 @@ Full Stack Development – MT2 Practical Examination (`fsd3-mt2`)
 
 A web-based **Campus Event Registration System** built with React.js (Vite), Node.js, Express.js, MongoDB, and Mongoose.
 
+- **Student Name:** ANURAG ANAND
+- **Roll Number:** 2500320100254
+
+## Live Links
+
+- **Frontend:** https://fsd3-mt2-frontend-w64d.onrender.com/
+- **Backend:** https://fsd3-mt2-0eg0.onrender.com
+
 ## Project Structure
 
 ```text
@@ -53,10 +61,8 @@ fsd3-mt2/
 
 ## Database
 
-- Database Name: `CampusEventDB`
-- Collections:
-  - `events` (with `timestamps: true`)
-  - `registrations` (with `timestamps: true`, unique compound index on `{ rollNumber, eventId }`)
+- **Database Name:** `CampusEventDB`
+- **Collections:** `events`, `registrations` (`timestamps: true`)
 
 ## REST API Endpoints
 
@@ -65,7 +71,7 @@ fsd3-mt2/
 | --- | --- | --- |
 | `POST` | `/api/events` | Add a new event |
 | `GET` | `/api/events` | Get all events (optional `?search=<title>`) |
-| `DELETE` | `/api/events/:id` | Delete an event (and its linked registrations) |
+| `DELETE` | `/api/events/:id` | Delete an event |
 
 ### Student Registration APIs
 | Method | Endpoint | Description |
@@ -73,83 +79,20 @@ fsd3-mt2/
 | `POST` | `/api/registrations` | Register a student for an event |
 | `GET` | `/api/registrations` | Get all registrations with event details |
 
-## Setup & Execution Instructions
+## Run Locally
 
-### 1. Backend Setup
-
+### Backend
 ```bash
 cd backend
 npm install
-```
-
-Create a `.env` file (based on `.env.example`):
-
-```env
-PORT=5000
-MONGO_URI=mongodb://127.0.0.1:27017/CampusEventDB
-```
-
-Start the backend server:
-
-```bash
+# Add PORT and MONGO_URI to .env (see .env.example)
 npm start
 ```
 
-Or for development with auto-restart:
-
-```bash
-npm run dev
-```
-
-### 2. Frontend Setup
-
+### Frontend
 ```bash
 cd frontend
 npm install
-```
-
-Create a `.env` file (based on `.env.example`):
-
-```env
-VITE_API_URL=http://localhost:5000/api
-```
-
-Start the frontend development server:
-
-```bash
+# Add VITE_API_URL to .env (see .env.example)
 npm run dev
 ```
-
-Build for production:
-
-```bash
-npm run build
-```
-
-## Before Submitting to GitHub
-
-1. Update your name and roll number in the footer inside `frontend/src/App.jsx`.
-2. Ensure `.env` and `node_modules/` are NOT committed to GitHub (`.gitignore` is already configured).
-3. Initialize Git, commit, and push to your `fsd3-mt2` repository:
-
-```bash
-git init
-git add .
-git commit -m "Initial commit: Campus Event Registration System"
-git branch -M main
-git remote add origin <your-github-repo-url>
-git push -u origin main
-```
-
-## Render Deployment Notes
-
-- **Backend (Web Service)**:
-  - Root Directory: `backend`
-  - Build Command: `npm install`
-  - Start Command: `npm start`
-  - Environment Variables: `MONGO_URI` (your MongoDB connection string), `PORT`
-- **Frontend (Static Site)**:
-  - Root Directory: `frontend`
-  - Build Command: `npm install && npm run build`
-  - Publish Directory: `dist`
-  - Environment Variables: `VITE_API_URL` (e.g. `https://<your-backend>.onrender.com/api`)
