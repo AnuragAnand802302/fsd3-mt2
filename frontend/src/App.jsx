@@ -29,8 +29,8 @@ function App() {
 
       <footer className="footer">
         <p>
-          Campus Event Registration System &nbsp;|&nbsp; Name: YOUR_NAME &nbsp;|&nbsp;
-          Roll Number: YOUR_ROLL_NUMBER
+          Campus Event Registration System &nbsp;|&nbsp; Name: ANURAG ANAND &nbsp;|&nbsp;
+          Roll Number: 2500320100254
         </p>
       </footer>
     </div>
